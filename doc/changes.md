@@ -2,6 +2,10 @@
 
 ## next
 
+...
+
+## v1.0.0
+
 * ADD: parse the `firmware_version` field of probes
 * FIX: the `ccin` probe filter of `findprobe` had no effect
 * ADD: the new `ts` option prepends each result line with the current timestamp for the "some" and "most" output formatters
